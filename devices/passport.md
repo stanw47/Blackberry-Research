@@ -7,6 +7,7 @@
 | Bootloader | locked; boot-partition WP **power-on (`B_PWR_WP_EN`), not fused** — live `ext_csd` (2026-10-08) |
 | Root | rooted (uid-0) on the current board; old board red-blink `11011` |
 | Repo | https://github.com/stanw47/Blackberry-Passport-Research (private) |
+| Wireless radio map | [Passport wireless radio map](passport-wireless-radio-map.md) |
 
 **Headline:** MSM8974AA = exact `imggen` target → no-desolder Android/unlock path
 mapped; live `ext_csd` corrected the WP model (power-on, not permanent); the
