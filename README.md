@@ -74,7 +74,7 @@ Machine-readable index: [`devices.yml`](devices.yml).
   updater + switch the boot source; UART capture / chip replacement on the old
   board.
 - **Repo:** [Passport](https://github.com/stanw47/Blackberry-Passport-Research)
-- **Wireless radio map:** [Passport radio map](devices/passport-wireless-radio-map.md)
+- **Wireless radio map:** [Passport radio map](devices/passport-wireless-radio.md)
   - Wi-Fi/Bluetooth/FM (BCM4339), NFC (BCM20795A1), cellular/GNSS, PPS/SSH/Term49 commands.
 
 ### Passport (Android prototype / `oslo`)
